@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PANACEA WATERPROOFING CO</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        background: #f7f9fc;
+        color: #333;
+    }
+
+    /* HEADER */
+    header {
+        background: linear-gradient(90deg, #006d77, #0096c7);
+        padding: 25px;
+        text-align: center;
+        color: white;
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* NAV */
+    nav {
+        background: #023e8a;
+        padding: 12px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 18px;
+        font-size: 16px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #90e0ef;
+    }
+
+    /* CONTAINERS */
+    .section {
+        width: 90%;
+        max-width: 1100px;
+        margin: 40px auto;
+        background: white;
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        color: #023e8a;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    ul {
+        margin-top: 15px;
+        line-height: 1.9;
+        font-size: 16px;
+        padding-left: 20px;
+    }
+
+    /* CARDS */
+    .cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: linear-gradient(145deg, #caf0f8, #ade8f4);
+        padding: 25px;
+        width: 240px;
+        margin: 12px;
+        border-radius: 18px;
+        text-align: center;
+        font-weight: 600;
+        font-size: 18px;
+        transition: 0.3s;
+        border: 2px solid #0096c7;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    /* CONTACT & FORM */
+    .contact-info {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    .contact-box {
+        width: 80%;
+        max-width: 600px;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 14px;
+        margin: 12px 0;
+        border-radius: 8px;
+        border: 2px solid #ccc;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #0096c7;
+        outline: none;
+        box-shadow: 0 0 10px rgba(0,150,199,0.3);
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        background: #0077b6;
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #023e8a;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #0077b6;
+        padding: 20px;
+        text-align: center;
+        color: white;
+        margin-top: 40px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+</style>
+</head>
+
+<body>
+
+<header>PANACEA WATERPROOFING CO</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#contact">Contact</a>
+    <a href="#enquiry">Enquiry</a>
+    <a href="admin.html">Admin Panel</a>
+</nav>
+
+<!-- ABOUT -->
+<div id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        PANACEA WATERPROOFING CO is a leading waterproofing specialist with 
+        <b>25+ years of proven expertise</b> and 100+ successful projects.
+    </p>
+</div>
+
+<!-- SERVICES -->
+<div id="services" class="section">
+    <h2>Our Services</h2>
+    <ul>
+        <li>✔ Terrace Waterproofing</li>
+        <li>✔ Bathroom Waterproofing</li>
+        <li>✔ Crack Treatment</li>
+        <li>✔ Foundation Waterproofing</li>
+    </ul>
+</div>
+
+<!-- WHY US -->
+<div id="why" class="section">
+    <h2>Why Choose Us</h2>
+    <div class="cards">
+        <div class="card">25+ Years Experience</div>
+        <div class="card">10 Year Guarantee</div>
+        <div class="card">On-Time Work</div>
+        <div class="card">100+ Projects</div>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p class="contact-info"><b>📞 Phone:</b> +91 9529482931</p>
+    <p class="contact-info"><b>📧 Email:</b> panaceawaterproofing@gmail.com</p>
+</div>
+
+<!-- ENQUIRY FORM -->
+<div id="enquiry" class="section">
+    <h2>Let Us Contact You</h2>
+    <div class="contact-box">
+        <form id="enquiryForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="phone" placeholder="Your Phone Number" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    © 2025 PANACEA WATERPROOFING CO — All Rights Reserved.
+</footer>
+
+<!-- BACKEND CONNECTIVITY -->
+<script>
+document.getElementById("enquiryForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const data = {
+        name: document.getElementById("name").value,
+        phone: document.getElementById("phone").value,
+        email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+    };
+
+    try {
+        const res = await fetch("http://43.204.229.198:5000/api/enquiry", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data)
+        });
+
+        if (!res.ok) throw new Error();
+
+        alert("Enquiry submitted successfully!");
+        this.reset();
+
+    } catch (err) {
+        alert("Error submitting enquiry. Please try again.");
+    }
+});
+</script>
+
+</body>
+</html>

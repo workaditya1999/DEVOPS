@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Admin Panel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+
+    body { background: #f7f9fc; color: #333; }
+
+    header {
+        background: linear-gradient(90deg, #006d77, #0096c7);
+        padding: 25px;
+        text-align: center;
+        color: white;
+        font-size: 30px;
+        font-weight: 700;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .section {
+        width: 90%;
+        max-width: 1100px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #023e8a;
+        font-size: 26px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    th {
+        background: #0096c7;
+        color: white;
+        padding: 12px;
+        text-align: left;
+        font-size: 16px;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+        font-size: 14px;
+    }
+
+    tr:hover { background: #f1f5f9; }
+
+    footer {
+        background: #0077b6;
+        text-align: center;
+        padding: 15px;
+        color: white;
+        margin-top: 40px;
+    }
+</style>
+</head>
+
+<body>
+
+<header> Admin  Panel</header>
+
+<div class="section">
+
+    <h2>All Enquiries</h2>
+
+    <table id="enquiryTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Message</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+</div>
+
+<footer>© 2025 PANACEA WATERPROOFING CO — Admin Panel</footer>
+
+<script>
+async function loadData() {
+    try {
+        const res = await fetch("http://43.204.229.198:5000/api/enquiry");
+        const data = await res.json();
+
+        const tbody = document.querySelector("#enquiryTable tbody");
+        tbody.innerHTML = "";
+
+        data.forEach(item => {
+            tbody.innerHTML += `
+                <tr>
+                    <td>${item.name}</td>
+                    <td>${item.phone}</td>
+                    <td>${item.email}</td>
+                    <td>${item.message}</td>
+                </tr>
+            `;
+        });
+
+    } catch (err) {
+        alert("Error loading data");
+    }
+}
+
+loadData();
+setInterval(loadData, 5000);
+</script>
+
+</body>
+</html>

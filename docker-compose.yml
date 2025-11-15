@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+  frontend:
+    build: ./frontend
+    container_name: panacea-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    container_name: panacea-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGO_URL=mongodb://mongo:27017/panacea
+    depends_on:
+      - mongo
+
+  mongo:
+    image: mongo
+    container_name: panacea-mongo
+    volumes:
+      - ./mongo-data:/data/db
+    ports:
+      - "27017:27017"
+
+networks:
+  default:
+    driver: bridge
